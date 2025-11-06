@@ -1,0 +1,191 @@
+.students-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.students-container h2 {
+  color: #2575fc;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.students-container button {
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-bottom: 1.5rem;
+}
+
+.students-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(37, 117, 252, 0.3);
+}
+
+.students-container form {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: end;
+}
+
+.students-container form input {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.7rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.students-container form input:focus {
+  border-color: #2575fc;
+}
+
+.students-container form button[type="submit"] {
+  background: #4caf50;
+  margin-bottom: 0;
+}
+
+.students-container form button[type="submit"]:hover {
+  background: #45a049;
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.students-container form button[type="button"] {
+  background: #f44336;
+  margin-bottom: 0;
+}
+
+.students-container form button[type="button"]:hover {
+  background: #da190b;
+  box-shadow: 0 4px 15px rgba(244, 67, 54, 0.3);
+}
+
+.students-container table {
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  border-collapse: collapse;
+}
+
+.students-container th {
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+  color: white;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.students-container td {
+  padding: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 1rem;
+}
+
+.students-container tr:hover {
+  background: #f8f9fa;
+}
+
+.students-container tr:last-child td {
+  border-bottom: none;
+}
+
+.students-container td button {
+  margin: 0 0.25rem;
+  padding: 0.4rem 1rem;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+.students-container td button:first-of-type {
+  background: #ff9800;
+}
+
+.students-container td button:first-of-type:hover {
+  background: #f57c00;
+  box-shadow: 0 2px 8px rgba(255, 152, 0, 0.3);
+}
+
+.students-container td button:last-of-type {
+  background: #f44336;
+}
+
+.students-container td button:last-of-type:hover {
+  background: #da190b;
+  box-shadow: 0 2px 8px rgba(244, 67, 54, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .students-container {
+    padding: 15px;
+  }
+  
+  .students-container form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .students-container form input {
+    min-width: auto;
+    margin-bottom: 0.5rem;
+  }
+  
+  .students-container table {
+    overflow-x: auto;
+    display: block;
+    white-space: nowrap;
+  }
+  
+  .students-container thead,
+  .students-container tbody,
+  .students-container tr {
+    display: block;
+  }
+  
+  .students-container tr {
+    border: 1px solid #ccc;
+    margin-bottom: 0.5rem;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .students-container th,
+  .students-container td {
+    display: block;
+    text-align: right;
+    border: none;
+    padding: 0.5rem 1rem;
+  }
+  
+  .students-container th {
+    text-align: center;
+    background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+  }
+  
+  .students-container td::before {
+    content: attr(data-label) ": ";
+    float: left;
+    font-weight: bold;
+    color: #2575fc;
+  }
+}

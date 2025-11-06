@@ -1,0 +1,86 @@
+.marks-results-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.marks-results-container h2 {
+  color: #2575fc;
+  margin-bottom: 2rem;
+}
+
+.performance-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.perf-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.perf-card h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.perf-card div {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.marks-results-container table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.marks-results-container th {
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+  color: white;
+  padding: 1rem;
+  text-align: left;
+}
+
+.marks-results-container td {
+  padding: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.ai-insights {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+}
+
+.ai-insights h3 {
+  color: #2575fc;
+  margin-bottom: 1rem;
+}
+
+.insight {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #2575fc;
+}
+
+.insight.trend-improving {
+  background: #e8f5e8;
+  border-left-color: #4caf50;
+}
+
+.insight.risk {
+  background: #fff3e0;
+  border-left-color: #ff9800;
+}
